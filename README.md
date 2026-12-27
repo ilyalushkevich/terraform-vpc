@@ -25,9 +25,9 @@ No modules.
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_subnet_name"></a> [subnet\_name](#input\_subnet\_name) | (Optional) - Имя подсети. | `string` | `"subnet"` | no |
+| <a name="input_subnet_name"></a> [subnet\_name](#input\_subnet\_name) | (Optional) - Имя подсети. По умолчанию формируется из имени сети и суффикса зоны, например `gitlab-cicd-course-subnet-d`. | `string` | `null` | no |
 | <a name="input_subnet_zone"></a> [subnet\_zone](#input\_subnet\_zone) | (Optional) - Зона доступности, в которой будет создана подсеть. | `string` | `"ru-central1-d"` | no |
-| <a name="input_vpc_name"></a> [vpc\_name](#input\_vpc\_name) | (Optional) - Имя сети. | `string` | `"cicdcourse-network"` | no |
+| <a name="input_vpc_name"></a> [vpc\_name](#input\_vpc\_name) | (Optional) - Имя сети. | `string` | `"gitlab-cicd-course"` | no |
 
 ## Outputs
 

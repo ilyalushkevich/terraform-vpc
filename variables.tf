@@ -7,7 +7,7 @@
 variable "vpc_name" {
   description = "(Optional) - Имя сети."
   type        = string
-  default     = "cicdcourse-network"
+  default     = "gitlab-cicd-course"
 }
 
 ###################################################
@@ -17,9 +17,9 @@ variable "vpc_name" {
 ###################################################
 
 variable "subnet_name" {
-  description = "(Optional) - Имя подсети."
+  description = "(Optional) - Имя подсети. По умолчанию формируется из имени сети и суффикса зоны, например gitlab-cicd-course-subnet-d."
   type        = string
-  default     = "subnet"
+  default     = null
 }
 
 variable "subnet_zone" {
