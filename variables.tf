@@ -6,8 +6,8 @@
 
 variable "vpc_name" {
   description = "(Optional) - Имя сети."
-  type = string
-  default = "cicdcourse-network"
+  type        = string
+  default     = "cicdcourse-network"
 }
 
 ###################################################
@@ -18,12 +18,12 @@ variable "vpc_name" {
 
 variable "subnet_name" {
   description = "(Optional) - Имя подсети."
-  type = string
-  default = "subnet"
+  type        = string
+  default     = "subnet"
 }
 
 variable "subnet_zone" {
   description = "(Optional) - Зона доступности, в которой будет создана подсеть."
-  type = string
-  default = "ru-central1-d"
+  type        = string
+  default     = "ru-central1-d"
 }

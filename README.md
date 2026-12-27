@@ -2,13 +2,13 @@
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_yandex"></a> [yandex](#requirement\_yandex) | = 0.204.0 |
+| <a name="requirement_yandex"></a> [yandex](#requirement\_yandex) | = 0.272.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_yandex"></a> [yandex](#provider\_yandex) | = 0.204.0 |
+| <a name="provider_yandex"></a> [yandex](#provider\_yandex) | = 0.272.0 |
 
 ## Modules
 
@@ -18,8 +18,8 @@ No modules.
 
 | Name | Type |
 |------|------|
-| [yandex_vpc_network.network](https://registry.terraform.io/providers/yandex-cloud/yandex/0.204.0/docs/resources/vpc_network) | resource |
-| [yandex_vpc_subnet.subnet](https://registry.terraform.io/providers/yandex-cloud/yandex/0.204.0/docs/resources/vpc_subnet) | resource |
+| [yandex_vpc_network.network](https://registry.terraform.io/providers/yandex-cloud/yandex/0.272.0/docs/resources/vpc_network) | resource |
+| [yandex_vpc_subnet.subnet](https://registry.terraform.io/providers/yandex-cloud/yandex/0.272.0/docs/resources/vpc_subnet) | resource |
 
 ## Inputs
 
